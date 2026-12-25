@@ -1,0 +1,110 @@
+{
+  "name": "Sources de François",
+  "sources": [
+    {
+      "id": "7086384324753337104",
+      "name": "AralosBD",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://aralosbd.fr",
+      "supportsLatest": true,
+      "nsfw": false,
+      "apiVersion": 3,
+      "icon": "icons/fr.aralosbd.png",
+      "file": "sources/fr.aralosbd.js",
+      "sha256": "6739ffd722f99a0ee1f2181e5e5a59383df04e1c57f26539819e1dbb125a047f"
+    },
+    {
+      "id": "316968276877762203",
+      "name": "BDplus",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://bdplus.cc",
+      "supportsLatest": true,
+      "nsfw": true,
+      "apiVersion": 3,
+      "icon": "icons/fr.bdplus.png",
+      "file": "sources/fr.bdplus.js",
+      "sha256": "8b90bee19e988bdff6d9adfa9ef020957cdfb3ffd58726b41f4a8e7043974046"
+    },
+    {
+      "id": "7468849851372889790",
+      "name": "Comics Tracker",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://comics-tracker.net",
+      "supportsLatest": true,
+      "nsfw": true,
+      "imageHeaders": {
+        "Referer": "https://comics-tracker.net/"
+      },
+      "apiVersion": 2,
+      "icon": "icons/fr.comicstracker.png",
+      "file": "sources/fr.comicstracker.js",
+      "sha256": "425b9cb43abed148d36e269383d740a395f2ad2eaca1e450e32c28927c7514a6"
+    },
+    {
+      "id": "11",
+      "name": "Japscan",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://www.japscan.foo",
+      "supportsLatest": true,
+      "rateLimits": [
+        {
+          "host": "japscan.foo",
+          "permits": 1,
+          "periodMs": 2000
+        }
+      ],
+      "apiVersion": 2,
+      "icon": "icons/fr.japscan.png",
+      "file": "sources/fr.japscan.js",
+      "sha256": "8bcc89c6d3d2799af908c1c69888dd223122f0fe50b77564dce1bd1e00a04054"
+    },
+    {
+      "id": "8647761747185981431",
+      "name": "Lelmanga",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://www.lelmanga.com",
+      "supportsLatest": true,
+      "apiVersion": 2,
+      "icon": "icons/fr.lelmanga.png",
+      "file": "sources/fr.lelmanga.js",
+      "sha256": "bc58be3ce441fb7bfa5bb66d8f9ea2a7f7c7f64e9018b251a3ad2e0158eb92ef"
+    },
+    {
+      "id": "2455131357585282669",
+      "name": "Scan VF",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://www.scan-vf.net",
+      "supportsLatest": true,
+      "apiVersion": 2,
+      "icon": "icons/fr.scanvf.png",
+      "file": "sources/fr.scanvf.js",
+      "sha256": "ef70cbf6a8347ae098d3a4e114709ea710e24a812d0db0cba5ca030ccd153a8f"
+    },
+    {
+      "id": "6516188872647980679",
+      "name": "Sushi-Scan",
+      "lang": "fr",
+      "version": "1.0.0",
+      "baseUrl": "https://sushiscan.net",
+      "supportsLatest": true,
+      "nsfw": true,
+      "rateLimits": [
+        {
+          "host": "sushiscan.net",
+          "permits": 2,
+          "periodMs": 1000
+        }
+      ],
+      "apiVersion": 2,
+      "icon": "icons/fr.sushiscan.png",
+      "file": "sources/fr.sushiscan.js",
+      "sha256": "1eb7ed0aaccbfec35ac577dee1e5b81babe98e55f40a856c170c99c32f638767"
+    }
+  ]
+}
